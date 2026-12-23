@@ -1,2 +1,2 @@
 # Progress-ABL
-Aqui esta meu Roadmap de aprendizado sobre a linguagem Progress ABL.
+Este é o meu roadmap de aprendizado da linguagem Progress ABL.
