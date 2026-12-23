@@ -1,13 +1,13 @@
-DEF VAR cContador AS INT NO-UNDO.
-DEF VAR nNumero AS INT NO-UNDO.
-DEF VAR rResultado AS INT NO-UNDO.
+DEF VAR iContador AS INT NO-UNDO.
+DEF VAR iNumero AS INT NO-UNDO.
+DEF VAR iResultado AS INT NO-UNDO.
 ASSIGN
-    nNumero = 0.
-IF nNumero > 0 THEN DO:
-    MESSAGE "=== TABUADA DO "nNumero" ===".
-    DO cContador = 1 TO 10:
-        rResultado = nNumero * cContador.
-        MESSAGE nNumero "x" cContador "=" rResultado.
+    iNumero = 0.
+IF iNumero > 0 THEN DO:
+    MESSAGE "=== TABUADA DO "iNumero" ===".
+    DO iContador = 1 TO 10:
+        iResultado = iNumero * iContador.
+        MESSAGE iNumero "x" iContador "=" iResultado.
     END.  
 END.  
 ELSE DO:
